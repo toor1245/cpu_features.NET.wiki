@@ -1,8 +1,9 @@
-### Requirements
+## Requirements
 * CMake `>=3.8`
 * C compiler ([Supported compilers](local-nuget-package-building#supported-compilers))
 * dotnet
 
+## Nuget Creation
 ### Build binaries
 ```cmd
 cmake . -Bcmake-build-release -DCMAKE_BUILD_TYPE=Release
@@ -38,7 +39,8 @@ dotnet pack -c Release -o out
 ### Get nuget package
 Your nuget package will be located in `out` folder.
 
-### Supported compilers
+
+## Supported compilers
 - MSVC
 - GCC
 - CLang
