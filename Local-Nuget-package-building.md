@@ -39,3 +39,6 @@ dotnet pack -c Release -o out
 Your nuget package will be located in `out` folder.
 
 ### Supported compilers
+- MSVC
+- GCC
+- CLang
