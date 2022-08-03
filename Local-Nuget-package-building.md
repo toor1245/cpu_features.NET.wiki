@@ -1,7 +1,7 @@
 ## Requirements
 * CMake `>=3.8`
 * C compiler ([Supported compilers](Local-Nuget-package-building#supported-compilers))
-* dotnet
+* dotnet (Supporting .Net Standard 1.1)
 
 ## Nuget Creation
 ### Build binaries
