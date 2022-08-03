@@ -6,7 +6,7 @@
 ## Nuget Creation
 
 ### Build binaries
-For now this commands should be executed with _admin privileges_ e.g. from the root project directory
+For now this commands should be executed with _admin privileges_, e.g. from the root project directory
 ```cmd
 cmake . -Bcmake-build-release -DCMAKE_BUILD_TYPE=Release
 cmake --build "cpu_features.NET/cmake-build-release" --config=Release
