@@ -27,7 +27,8 @@ For example at the moment [cpu_features.NET](https://github.com/toor1245/cpu_fea
 ### Configure C# project
 In `src/CpuFeaturesDotNet/CpuFeaturesDotNet.csproj` should be placed configuration for each binary that is used.
 
-> :warning: __Be careful__: `cmake` generating overrides `csproj` for local development with config for only current host OS & arch
+> :warning: **Be careful:**
+> `cmake` generating overrides `csproj` for local development with config for only current host OS & arch
 
 ```xml
 <ItemGroup>
