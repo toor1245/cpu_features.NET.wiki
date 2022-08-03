@@ -48,4 +48,4 @@ dotnet build "src/CpuFeaturesDotNet/CpuFeaturesDotNet.csproj" -c Release
 dotnet pack -c Release -o out
 ```
 ### Get nuget package
-Your nuget package will be located in `out` folder.
+Your nuget package should be located in `out` folder (or whatever folder you set in previous step).
